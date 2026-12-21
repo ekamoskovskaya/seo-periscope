@@ -1,0 +1,14 @@
+{
+  "name": "seo-periscope-tools",
+  "owner": {
+    "name": "Ekaterina Moskovskaya"
+  },
+  "plugins": [
+    {
+      "name": "seo-periscope",
+      "source": "./plugins/seo-periscope",
+      "description": "Find out where competitors lead and what their strategy might be. Compare rankings, search visibility and brand presence in AI answers.",
+      "displayName": "SEO Periscope by Moskovskaya"
+    }
+  ]
+}

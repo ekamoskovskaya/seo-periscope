@@ -1,0 +1,24 @@
+{
+  "name": "seo-periscope",
+  "version": "0.3.7",
+  "description": "Find out where competitors lead and what their strategy might be. Compare rankings, search visibility and brand presence in AI answers.",
+  "author": {
+    "name": "Ekaterina Moskovskaya",
+    "url": "https://github.com/ekamoskovskaya"
+  },
+  "homepage": "https://github.com/ekamoskovskaya/seo-periscope",
+  "keywords": [
+    "seo",
+    "competitor-analysis",
+    "search-rankings",
+    "marketing",
+    "google",
+    "yandex",
+    "search-visibility",
+    "ai-search",
+    "competitor-strategy"
+  ],
+  "displayName": "SEO Periscope by Moskovskaya",
+  "icon": "./skills/seo-periscope/assets/logo.png",
+  "documentationUrl": "https://github.com/ekamoskovskaya/seo-periscope"
+}

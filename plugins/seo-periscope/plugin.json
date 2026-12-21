@@ -1,0 +1,50 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "seo-periscope",
+  "version": "0.3.7",
+  "description": "Find out where competitors lead and what their strategy might be. Compare rankings, search visibility and brand presence in AI answers.",
+  "author": {
+    "name": "Ekaterina Moskovskaya",
+    "url": "https://github.com/ekamoskovskaya"
+  },
+  "homepage": "https://github.com/ekamoskovskaya/seo-periscope",
+  "keywords": [
+    "seo",
+    "competitor-analysis",
+    "search-rankings",
+    "marketing",
+    "google",
+    "yandex",
+    "search-visibility",
+    "ai-search",
+    "competitor-strategy"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SEO Periscope by Moskovskaya",
+        "shortDescription": "Competitor SEO strategies",
+        "longDescription": "🌐 Русский / English\nTo choose a reply language, send “Русский / English” in the chat.\n\nSEO Periscope by Ekaterina Moskovskaya\n\nFind out where competitors lead and what their strategy might be. Compare rankings, search visibility and brand presence in AI answers. Use pages, exports and saved answers to spot recurring tactics across 1–5 competitors and see who gets cited or recommended.\n\nCompare two files or direct Wayback capture links. Type Demo for a sample.",
+        "developerName": "Ekaterina Moskovskaya",
+        "category": "Business & Operations",
+        "websiteURL": "https://github.com/ekamoskovskaya/seo-periscope",
+        "brandColor": "#02071C",
+        "brandColorDark": "#C4FB2A",
+        "composerIcon": "./skills/seo-periscope/assets/icon.png",
+        "logo": "./skills/seo-periscope/assets/logo.png",
+        "defaultPrompt": [
+          "Show me where competitors outperform me and what strategy they may be using to gain visibility.",
+          "Compare two versions of a page and show me what changed."
+        ]
+      },
+      "publication": {
+        "translations": {
+          "ru-RU": {
+            "subtitle": "SEO-стратегии конкурентов",
+            "description": "🌐 Русский / English\nДля выбора языка отправьте в чат «Русский / English».\n\nАвтор — Ekaterina Moskovskaya\n\nУзнайте, в чем конкуренты вас опережают и на что делают ставку в продвижении. Сравните позиции, видимость в поиске и присутствие брендов в ответах ИИ. По страницам и выгрузкам изучите тактику 1–5 конкурентов. По сохраненным ответам проверьте, на кого ИИ ссылается и кого рекомендует.\n\nДля сравнения дайте две копии или две ссылки на снимки Wayback Machine. Пример по команде «Демо»."
+          }
+        }
+      }
+    }
+  }
+}
