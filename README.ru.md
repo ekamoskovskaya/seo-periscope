@@ -20,6 +20,8 @@
 | [Claude Code](docs/claude-code.ru.md) | Чат, терминал или локальная копия | [ZIP плагина](https://github.com/ekamoskovskaya/seo-periscope/releases/latest/download/SEO-Periscope-Claude.zip) |
 | [Любой чат](INSTALL.ru.md#без-установки) | Без установки | [SEO-Periscope-Chat.md](downloads/SEO-Periscope-Chat.md) |
 
+**Codex на компьютере.** Перед установкой через чат нажмите **«Выберите свой проект»** над полем ввода. Выберите локальный проект или откройте пустую папку, например `SEO-Test`. [Пошаговая инструкция](docs/codex.ru.md#выбор-локального-проекта)
+
 В ChatGPT ищите **SEO Periscope by Moskovskaya**. После импорта ZIP в поле «Разработчик» может появиться имя владельца копии. Автор плагина — Ekaterina Moskovskaya.
 
 [Полная инструкция](INSTALL.ru.md) · [Пример анализа](INSTALL.ru.md#проверка)

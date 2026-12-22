@@ -12,6 +12,8 @@ Select your app to open its guide.
 | [Claude Code](docs/claude-code.md) | Chat, terminal or local copy | [Plugin ZIP](https://github.com/ekamoskovskaya/seo-periscope/releases/latest/download/SEO-Periscope-Claude.zip) |
 | [Any chat](INSTALL.md#without-installation) | No installation | [SEO-Periscope-Chat.md](downloads/SEO-Periscope-Chat.md) |
 
+**Codex desktop.** Before installing through chat, use the project picker above the message box. Select a local project or open an empty folder such as `SEO-Test`. [Step-by-step guide](docs/codex.md#choose-a-local-project)
+
 In ChatGPT, look for **SEO Periscope by Moskovskaya**. After ZIP import, ChatGPT may list the owner of the copy as the developer. Ekaterina Moskovskaya created the plugin.
 
 ## Without installation
@@ -48,6 +50,8 @@ Use this method if you have the project files or want to use a local folder as y
 |---|---|
 | Codex | `.agents/skills/seo-periscope/SKILL.md` |
 | Claude Code | `.claude/skills/seo-periscope/SKILL.md` |
+
+In Codex, select the project root folder that contains `.agents`.
 
 On macOS, press **⌘ + Shift + .** in Finder to see hidden folders. On Windows, enable hidden items in File Explorer. Check for an existing copy before replacing anything. Start a new session in that project and select the skill.
 
@@ -122,6 +126,7 @@ The demo shows that the chat could read the sample. To verify a plugin installat
 | A plugin named `seo-periscope` already exists | [Update the plugin in the ChatGPT editor](docs/chatgpt.md#update-the-plugin). |
 | The archive is rejected or `plugin.json` is missing | Check the name. Use `SEO-Periscope-ChatGPT.zip` or `SEO-Periscope-ChatGPT-RU.zip` for ChatGPT or `SEO-Periscope-Claude.zip` for Claude. Download a fresh copy and keep it zipped. |
 | Your ZIP contains a whole project with a `plugins` folder | **Code → Download ZIP** creates a [local copy](INSTALL.md#local-copy). Use the ZIP linked in your app’s section for plugin imports. |
+| `Unknown local project` when sending a message in Codex | Copy the command. Use the project picker to [open an existing folder](docs/codex.md#choose-a-local-project). Resend the command in a new chat in that project. |
 | `zsh: command not found: codex` or Windows does not recognize `codex` | Your terminal cannot find Codex CLI. For a quick demo, [use the chat file](INSTALL.md#without-installation). For the terminal, check the [Codex CLI setup](https://developers.openai.com/codex/cli/), reopen your terminal and repeat `codex --version`. |
 | `git: command not found` or an `xcode-select` error on macOS | Check `git --version`. If needed, install [Git for macOS](https://git-scm.com/install/mac) or [Git for Windows](https://git-scm.com/install/windows), reopen the terminal and check again. On a Mac requesting developer tools, `xcode-select --install` starts their installation. |
 | Codex does not recognize `plugin add` | If the marketplace was added, enter `/plugins` in Codex CLI and select **SEO Periscope**. If that menu is unavailable, update the CLI or [use the file](INSTALL.md#without-installation). |

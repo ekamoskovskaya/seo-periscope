@@ -20,6 +20,8 @@ Select your app to open its guide.
 | [Claude Code](docs/claude-code.md) | Chat, terminal or local copy | [Plugin ZIP](https://github.com/ekamoskovskaya/seo-periscope/releases/latest/download/SEO-Periscope-Claude.zip) |
 | [Any chat](INSTALL.md#without-installation) | No installation | [SEO-Periscope-Chat.md](downloads/SEO-Periscope-Chat.md) |
 
+**Codex desktop.** Before installing through chat, use the project picker above the message box. Select a local project or open an empty folder such as `SEO-Test`. [Step-by-step guide](docs/codex.md#choose-a-local-project)
+
 In ChatGPT, look for **SEO Periscope by Moskovskaya**. After ZIP import, ChatGPT may list the owner of the copy as the developer. Ekaterina Moskovskaya created the plugin.
 
 [Full guide](INSTALL.md) · [Sample analysis](INSTALL.md#verify-the-demo)

@@ -12,6 +12,8 @@
 | [Claude Code](docs/claude-code.ru.md) | Чат, терминал или локальная копия | [ZIP плагина](https://github.com/ekamoskovskaya/seo-periscope/releases/latest/download/SEO-Periscope-Claude.zip) |
 | [Любой чат](INSTALL.ru.md#без-установки) | Без установки | [SEO-Periscope-Chat.md](downloads/SEO-Periscope-Chat.md) |
 
+**Codex на компьютере.** Перед установкой через чат нажмите **«Выберите свой проект»** над полем ввода. Выберите локальный проект или откройте пустую папку, например `SEO-Test`. [Пошаговая инструкция](docs/codex.ru.md#выбор-локального-проекта)
+
 В ChatGPT ищите **SEO Periscope by Moskovskaya**. После импорта ZIP в поле «Разработчик» может появиться имя владельца копии. Автор плагина — Ekaterina Moskovskaya.
 
 ## Без установки
@@ -48,6 +50,8 @@
 |---|---|
 | Codex | `.agents/skills/seo-periscope/SKILL.md` |
 | Claude Code | `.claude/skills/seo-periscope/SKILL.md` |
+
+В Codex выберите папку проекта, в которой лежит `.agents`.
 
 На Mac скрытые папки видны в Finder по **⌘ + Shift + .**. В Windows включите показ скрытых элементов в Проводнике. Если папка с таким именем уже есть, сначала выясните, какая версия там лежит. Откройте новую сессию в рабочем проекте и выберите навык.
 
@@ -122,6 +126,7 @@ SEO Periscope, разбери встроенный пример на русск�
 | Плагин с именем `seo-periscope` уже существует | [Обновите плагин через редактор ChatGPT](docs/chatgpt.ru.md#обновление-плагина). |
 | Архив не принимается или нет `plugin.json` | Сверьте имя. Для ChatGPT нужен `SEO-Periscope-ChatGPT-RU.zip` или `SEO-Periscope-ChatGPT.zip`, для Claude — `SEO-Periscope-Claude.zip`. Скачайте нужный ZIP заново и оставьте его целым. |
 | Скачался целый проект с папкой `plugins` | Вы выбрали **Code → Download ZIP**. Это [локальная копия](INSTALL.ru.md#локальная-копия). Для импорта возьмите ZIP в разделе своей программы. |
+| `Unknown local project` при отправке сообщения в Codex | Скопируйте команду. Нажмите **«Выберите свой проект»** и [откройте существующую папку](docs/codex.ru.md#выбор-локального-проекта). Повторите команду в новом чате этого проекта. |
 | `zsh: command not found: codex` или Windows не распознает `codex` | Терминал не находит Codex CLI. Для демо откройте [чат с файлом](INSTALL.ru.md#без-установки). Для работы из терминала проверьте [установку Codex CLI](https://developers.openai.com/codex/cli/), заново откройте терминал и повторите `codex --version`. |
 | `git: command not found` или `xcode-select` на Mac | Проверьте `git --version`. Если Git отсутствует, настройте [Git для macOS](https://git-scm.com/install/mac) или [Git для Windows](https://git-scm.com/install/windows), откройте терминал заново и проверьте версию. Если Mac просит установить инструменты разработчика, запустите `xcode-select --install`. |
 | Codex не знает `plugin add` | Если каталог уже подключен, введите `/plugins` в Codex CLI и выберите **SEO Periscope**. Если раздела нет, обновите CLI или используйте [вариант без терминала](INSTALL.ru.md#без-установки). |
