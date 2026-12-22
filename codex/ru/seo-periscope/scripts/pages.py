@@ -47,7 +47,7 @@ def request(url,limit):
     # Pin the validated address and retain hostname verification and TLS SNI.
     c._create_connection=lambda addr,timeout,*args,**kw:socket.create_connection((ip,addr[1]),timeout)
     try:
-        c.request('GET',u.path+('?' + u.query if u.query else ''),headers={'User-Agent':BOT+'/0.3.8 (public page comparison)','Accept':'text/html,text/plain,application/xhtml+xml','Accept-Encoding':'identity'})
+        c.request('GET',u.path+('?' + u.query if u.query else ''),headers={'User-Agent':BOT+'/0.3.9 (public page comparison)','Accept':'text/html,text/plain,application/xhtml+xml','Accept-Encoding':'identity'})
         r=c.getresponse()
         data=r.read(limit+1)
         if len(data)>limit: raise ValueError("Size limit exceeded")

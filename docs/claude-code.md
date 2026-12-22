@@ -2,6 +2,8 @@
 
 # SEO Periscope by Moskovskaya · Claude Code
 
+With SEO Periscope selected, send `Menu` and reply with a task number. [Commands and examples](../INSTALL.md#commands)
+
 Compare competitor strategies using rankings, search visibility and AI answers. For an offline example, type “Strategy demo”.
 
 If you have the Claude plugin ZIP, extract it, copy `skills/seo-periscope` into the project’s `.claude/skills/` folder and start a new chat. Marketplace installs do not require a ZIP.

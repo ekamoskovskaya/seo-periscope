@@ -1,7 +1,7 @@
 {
   "name": "seo-periscope",
-  "version": "0.3.8",
-  "description": "Find out where competitors lead and what their strategy might be. Compare rankings, search visibility and brand presence in AI answers.",
+  "version": "0.3.9",
+  "description": "Type Menu to choose a task. Compare competitor SEO strategies, rankings, search visibility and brand presence in AI answers.",
   "author": {
     "name": "Ekaterina Moskovskaya",
     "url": "https://github.com/ekamoskovskaya"
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "SEO Periscope by Moskovskaya",
     "shortDescription": "Competitor SEO strategies",
-    "longDescription": "🌐 Русский / English\nTo choose a reply language, send “Русский / English” in the chat.\n\nSEO Periscope by Ekaterina Moskovskaya\n\nFind out where competitors lead and what their strategy might be. Compare rankings, search visibility and brand presence in AI answers. Use pages, exports and saved answers to spot recurring tactics across 1–5 competitors and see who gets cited or recommended.\n\nCompare two files or direct Wayback capture links. Type Demo for a sample.",
+    "longDescription": "🌐 Русский / English\nTo choose a reply language, send “Русский / English” in the chat.\n\nType “Menu” and choose a task by number, or ask in your own words.\n\nCompare your site with 1–5 competitors, check rankings and visibility, or see who gets cited and recommended in AI answers. To compare page versions, supply two copies or two direct Wayback capture links.\n\nTry “Strategy demo” without sharing your data.\n\nBy Ekaterina Moskovskaya",
     "developerName": "Ekaterina Moskovskaya",
     "category": "Business & Operations",
     "websiteURL": "https://github.com/ekamoskovskaya/seo-periscope",
@@ -31,6 +31,7 @@
     "composerIcon": "./skills/seo-periscope/assets/icon.png",
     "logo": "./skills/seo-periscope/assets/logo.png",
     "defaultPrompt": [
+      "Show the command menu",
       "Show me where competitors outperform me and what strategy they may be using to gain visibility.",
       "Compare two versions of a page and show me what changed."
     ]

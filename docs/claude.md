@@ -2,13 +2,15 @@
 
 # SEO Periscope by Moskovskaya · Claude
 
+With SEO Periscope selected, send `Menu` and reply with a task number. [Commands and examples](../INSTALL.md#commands)
+
 Compare competitor strategies using rankings, search visibility and AI answers. For an offline example, type “Strategy demo”.
 
 ## Plugin ZIP
 
 1. Download [SEO-Periscope-Claude.zip](https://github.com/ekamoskovskaya/seo-periscope/releases/latest/download/SEO-Periscope-Claude.zip). Keep it zipped.
 2. Open [Claude Plugins](https://claude.ai/plugins). Choose **Add → Upload plugin** and select `SEO-Periscope-Claude.zip`.
-3. Confirm the installation. Open a new chat and click **+** or type `/`, choose the `seo-periscope` skill and [run the demo](../INSTALL.md#verify-the-demo).
+3. Confirm the installation. Open a new chat and click **+** or type `/`, choose the `seo-periscope` skill and send “Menu”. Option 1 runs the [demo](../INSTALL.md#verify-the-demo).
 
 ## GitHub marketplace
 

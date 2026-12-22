@@ -2,6 +2,8 @@
 
 # SEO Periscope by Moskovskaya · Codex
 
+With SEO Periscope selected, send `$seo-periscope Menu` and reply with a task number. [Commands and examples](../INSTALL.md#commands)
+
 Compare competitor strategies using rankings, search visibility and AI answers. For an offline example, type “Strategy demo”.
 
 **[Choose a project](codex.md#choose-a-local-project)** · **[Skill by URL](codex.md#install-the-skill-by-url)** · [Examples](codex.md#explore-the-skill) · [Plugin](codex.md#install-the-plugin-in-chat) · [CLI](codex.md#codex-cli) · [Local copy](codex.md#install-from-a-local-folder) · [Update](codex.md#update-the-skill)

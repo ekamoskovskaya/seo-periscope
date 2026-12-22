@@ -16,6 +16,23 @@ Select your app to open its guide.
 
 In ChatGPT, look for **SEO Periscope by Moskovskaya**. After ZIP import, ChatGPT may list the owner of the copy as the developer. Ekaterina Moskovskaya created the plugin.
 
+## Commands
+
+With SEO Periscope selected, type **Menu**. In Codex, send `$seo-periscope Menu`. Reply to the menu with a number like `3`, or describe the task and supply your data directly.
+
+| # | Command | Example message |
+|---|---|---|
+| 1 | Demo | Show a sample analysis of a flower shop without browsing. |
+| 2 | Competitors | Compare my site atelier.example with studio.example for “bespoke coats” on Google in London. Where does my competitor lead? |
+| 3 | Changes | I attached two versions of one page, older first. What changed and what should I check in search? |
+| 4 | Rankings | Here are two months of rankings. For which queries did my competitor overtake me? |
+| 5 | AI answers | Here is an AI answer with its links. Whose content does it cite and which brand does it recommend? |
+| 6 | Strategy demo | Use the clinic CRM example to show how a lower-ranking competitor could become a threat. |
+
+Tasks 1 and 6 use fictional data. Replace the sample domains in task 2. For task 3, send text, HTML, screenshots or two direct Wayback capture links for the same page. For tasks 4 and 5, attach your rankings export or paste the AI answer, respectively.
+
+Type `Menu` to return, `Task 3` to jump straight to a task, or `Show example commands` for prompts in the chat.
+
 ## Without installation
 
 The `.md` file contains plain text instructions and a complete example. You can try it without installing a plugin, Git or Python.
@@ -25,12 +42,12 @@ The `.md` file contains plain text instructions and a complete example. You can 
 3. Paste this prompt and send it with your attachment.
 
 ```text
-Use the attached SEO Periscope instructions. Show me where competitors outperform me and what strategy they may be using to gain visibility.
+Use the attached SEO Periscope instructions. Show the command menu.
 ```
 
-**If you see plain text or the chat cannot read .md files**, open **Raw** on GitHub and copy the full text, including the table. Paste it below “Use the instructions below to start the competitor comparison.” Send both in one message.
+**If you see plain text or the chat cannot read .md files**, open **Raw** on GitHub and copy the full text, including the table. Paste it below “Use the instructions below to show the command menu.” Send both in one message.
 
-The first reply asks about your site, competitors, scope and channels. The [demo](INSTALL.md#verify-the-demo) is optional. Reattach the file when you start a new conversation. For a comparison over time, supply two dated versions of the page. The chat file contains no data collection scripts.
+Choose option 2 to compare sites. The [demo](INSTALL.md#verify-the-demo) is optional. Reattach the file when you start a new conversation. For a comparison over time, supply two dated versions of the page. The chat file contains no data collection scripts.
 
 ## Русский / English
 

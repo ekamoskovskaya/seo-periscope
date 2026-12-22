@@ -2,13 +2,15 @@
 
 # SEO Periscope by Moskovskaya · Claude
 
+После запуска SEO Periscope отправьте `Меню` и выберите задачу по номеру. [Команды и примеры](../INSTALL.ru.md#команды)
+
 Сравните стратегии конкурентов по позициям, видимости в поиске и ответам ИИ. Для примера без подключения к сети напишите «Демо стратегии».
 
 ## Плагин из ZIP
 
 1. Скачайте [SEO-Periscope-Claude.zip](https://github.com/ekamoskovskaya/seo-periscope/releases/latest/download/SEO-Periscope-Claude.zip). Сохраните его без распаковки.
 2. Откройте [Plugins в Claude](https://claude.ai/plugins). Нажмите **Add → Upload plugin** и выберите `SEO-Periscope-Claude.zip`.
-3. Подтвердите добавление. Откройте новый чат и нажмите **+** или введите `/`. Выберите навык `seo-periscope` и [запустите демо](../INSTALL.ru.md#проверка).
+3. Подтвердите добавление. Откройте новый чат и нажмите **+** или введите `/`. Выберите навык `seo-periscope` и отправьте «Меню». Пункт 1 запускает [демо](../INSTALL.ru.md#проверка).
 
 ## Каталог GitHub
 

@@ -8,7 +8,9 @@
 
 Find out where competitors lead and what their strategy might be. Compare rankings, search visibility and brand presence in AI answers.
 
-Choose 1–5 competitors and a query, topic, section or site. Compare organic search, AI answers in search and AI assistants separately. Use dated exports and saved answers to test hypotheses, even for rivals that rank below you. Start with your site and competitors. Type **Strategy demo** only if you want a sample.
+**Quick start** · Select SEO Periscope and type `Menu`. Reply with a task number or ask in your own words. [Commands and examples](INSTALL.md#commands)
+
+Choose 1–5 competitors and a query, topic, section or site. Compare organic search, AI answers in search and AI assistants separately. Use dated exports and saved answers to test hypotheses, even for rivals that rank below you.
 
 Select your app to open its guide.
 

@@ -7,7 +7,7 @@
     {
       "name": "seo-periscope",
       "source": "./plugins/seo-periscope",
-      "description": "Find out where competitors lead and what their strategy might be. Compare rankings, search visibility and brand presence in AI answers.",
+      "description": "Type Menu to choose a task. Compare competitor SEO strategies, rankings, search visibility and brand presence in AI answers.",
       "displayName": "SEO Periscope by Moskovskaya"
     }
   ]
