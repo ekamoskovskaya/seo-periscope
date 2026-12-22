@@ -12,6 +12,8 @@
 
 Нажмите на название программы, чтобы открыть инструкцию.
 
+Для быстрого сравнения добавьте «Короткий разбор». В ответе будут главный вывод, условия проверки, различия, гипотеза о стратегии и один следующий шаг.
+
 | Где пользоваться | Варианты запуска | Файл |
 |---|---|---|
 | [ChatGPT](docs/chatgpt.ru.md) | Плагин, навык или файл в чате | [ZIP на русском](https://github.com/ekamoskovskaya/seo-periscope/releases/latest/download/SEO-Periscope-ChatGPT-RU.zip) · [English ZIP](https://github.com/ekamoskovskaya/seo-periscope/releases/latest/download/SEO-Periscope-ChatGPT.zip) |

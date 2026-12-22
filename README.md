@@ -12,6 +12,8 @@ Choose 1–5 competitors and a query, topic, section or site. Compare organic se
 
 Select your app to open its guide.
 
+Add “Short review” for a concise comparison. The report covers the main finding, evidence, key differences, a strategy hypothesis and one next check.
+
 | Where to use it | Setup options | File |
 |---|---|---|
 | [ChatGPT](docs/chatgpt.md) | Plugin, skill or chat attachment | [English ZIP](https://github.com/ekamoskovskaya/seo-periscope/releases/latest/download/SEO-Periscope-ChatGPT.zip) · [ZIP на русском](https://github.com/ekamoskovskaya/seo-periscope/releases/latest/download/SEO-Periscope-ChatGPT-RU.zip) |
